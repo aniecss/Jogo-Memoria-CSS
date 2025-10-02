@@ -2,6 +2,8 @@
 
 Um jogo da memória simples feito com HTML, CSS e JavaScript. O objetivo é encontrar os pares de cartas iguais no menor tempo possível.
 
+![Print do jogo](imagens/print.png)
+
 ## Como jogar
 
 1. Abra o arquivo `index.html` no navegador.
@@ -21,5 +23,4 @@ Um jogo da memória simples feito com HTML, CSS e JavaScript. O objetivo é enco
 - Contador de movimentos.
 - Reinício do jogo a qualquer momento.
 - Design responsivo.
-
 
