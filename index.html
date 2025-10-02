@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprimorando Jogo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+ <!--Essa estrutura é apenas para treinar o javaScript do jogo da mémoria -->
+<body>
+    <main>
+        <h1>Jogo da Memória</h1>
+        <div class="informacoes">
+            <p id="movimentos">Movimentos: 0/10</p>
+            <p id="pares">Pares: 0/10</p>
+            <p id="tempo">Tempo: 00:00</p>
+            <button type="button" id="Reiniciar" onclick="reiniciar()">Reiniciar</button>
+            <button type="button" id="espiar" onclick="espiar()">Espiar</button>
+        </div>
+        <div class="tabuleiro">
+            <div id="grid">
+                <!--
+                <div class="card">
+                    <div class="inner">
+                        <div class="rosto frente"></div>
+                        <div class="rosto costa"></div>
+                    </div>
+                </div>
+                -->
+            </div>
+        </div>
+    </main>
+    <script src="scripts.js"></script>
+</body>
+</html>

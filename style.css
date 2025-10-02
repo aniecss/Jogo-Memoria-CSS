@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root {
+    --cor-primaria: #111728;
+    --cor-secundaria: #737373;
+    --cor-terciaria: #d0d0d0;
+    --fonte-primaria: sans-serif;
+}
+body {
+    background-color: var(--cor-primaria);
+    font-family: var(--fonte-primaria);
+}
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 5% 10px;
+    gap: 30px
+}
+h1 {
+    color: var(--cor-terciaria);
+}
+.tabuleiro {
+    width: 110%;
+    max-width: 750px;
+    height: 330px;
+    display: flex;
+    background-color: var(--cor-primaria);
+    border-radius: 20px;
+    border: 2px solid #111728;
+    box-shadow: 1px 1px 40px rgba(0, 0, 0, 0.3);
+}
+#grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    width: 100%;
+    max-width: 900px;
+}
+.card {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 2/1;
+    perspective: 1000px;
+    cursor: pointer;
+}
+.informacoes {
+    background-color: var(--cor-primaria);
+    font-family: var(--fonte-primaria);
+    display: flex;
+    font-size: 0.8rem;
+    gap: 55px;
+    align-items: center;
+    color: var(--cor-terciaria);
+    padding: 5px 10px;
+    border-radius: 8px;
+    box-shadow: 2px 1px 10px rgba(0, 0, 0, 0.3);
+}
+button {
+    width: 90px;
+    height: 25px;
+    border: none;
+    background-color: var(--cor-secundaria);
+    color: var(--cor-terciaria);
+    font-weight: bolder;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+button:hover {
+    background-color: #5a5a5a;
+    transform: scale(1.05);
+}
+.inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    transition: transform 0.6s ease;
+}
+.card.clicou .inner {
+    transform: rotateY(180deg);
+}
+.rosto {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+    backface-visibility: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+    color: var(--cor-terciaria);
+}
+.frente {
+    background-color: #1b2236;
+}
+.costa {
+    transform: rotateY(180deg);
+
+}
