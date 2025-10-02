@@ -22,7 +22,7 @@ const criarCarta = (cor) => {
   card.appendChild(inner)
 
   // define a imagem no verso
-  costa.style.backgroundImage = `url('/imagens/${cor}.jpg')`
+  costa.style.backgroundImage = `url('./imagens/${cor}.jpg')`
 
   // salva a cor como atributo
   card.setAttribute('data-cor', cor)
