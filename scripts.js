@@ -111,6 +111,8 @@ function reiniciar() {
   clearInterval(intervalo)
   segundos = 0
   minutos = 0
+  movimentos = 0
+  paresEcontrado = 0
 
   document.getElementById('pares').textContent = `Pares: ${paresEcontrado}/${totalPares}`
   document.getElementById('movimentos').textContent = `Movimentos: ${movimentos}/${maxMovimento}`
