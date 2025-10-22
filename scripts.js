@@ -101,7 +101,7 @@ function tempo() {
     tempo.textContent = `${minutos.toString().padStart(2,'0')}:${segundos.toString().padStart(2,'0')}`
 }
 let movimentos = 0
-const maxMovimento = 10
+const maxMovimento = 100
 let paresEcontrado = 0
 let totalPares = listaCartas.length // contar cartas
 
