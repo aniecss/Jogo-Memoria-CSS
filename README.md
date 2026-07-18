@@ -20,5 +20,7 @@ Um jogo da memória simples feito com HTML, CSS e JavaScript. O objetivo é enco
 - Embaralhamento aleatório das cartas a cada jogo.
 - Contador de movimentos.
 - Reinício do jogo a qualquer momento.
+
+  https://aniecss.github.io/Jogo-Memoria-CSS/
 - Design responsivo.
 
